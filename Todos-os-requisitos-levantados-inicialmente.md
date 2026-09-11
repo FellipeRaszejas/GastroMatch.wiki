@@ -113,4 +113,4 @@ Cadastro com verificação.
 - **Decidido: 100% ilustrativo, nada de pagamento.** Sem checkout, sem split de pagamento, sem gestão real de pedido/estoque/logística dentro da plataforma. O kit é só exibido no perfil (foto, tema, descrição, faixa de preço); se o usuário se interessar, o contato segue o mesmo caminho do 2.2.4 (redes sociais). Esta é a mesma feature descrita em [12 · Kits Ilustrativos](12-Kits-Ilustrativos) — não são duas funcionalidades diferentes.
 
 ---
-Próxima página: [03 · Decisões Tomadas](03-Decisoes-Tomadas)
+Próxima página: [Caminhos de Desenvolvimento](Caminhos-de-Desenvolvimento)
