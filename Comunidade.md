@@ -13,4 +13,4 @@ Feed de pratos preparados pelos usuários (foto, descrição, receita utilizada,
 *Galeria de resultados por receita*: mesma dependência do sistema de comunidade. Dificuldade 🟠 Média/Alta.
 
 ---
-Próxima página: [10 · Restaurantes e Mapa Gastronômico](10-Restaurantes-e-Mapa)
+Próxima página: [Restaurantes e Mapa Gastronômico](Restaurantes-e-Mapa-Gastronômico)
