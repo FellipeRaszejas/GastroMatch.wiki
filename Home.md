@@ -11,6 +11,4 @@ _**Aviso: adicionar imagens da protótipação posteriormente**_
 
 
 ---
-Próxima página: [Todos os requisitos levantados inicialmente
-](Todos os requisitos levantados inicialmente
-)
+Próxima página: [Todos os requisitos levantados inicialmente](Todos os requisitos levantados inicialmente)
