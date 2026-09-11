@@ -33,4 +33,4 @@ A página de instruções da receita, com passos individuais (ingrediente, instr
 - *Leitura automática da receita* (Text-to-Speech, ex. Amazon Polly): Dificuldade 🟡 Média.
 
 ---
-Próxima página: [09 · Comunidade](09-Comunidade)
+Próxima página: [Comunidade](Comunidade)
